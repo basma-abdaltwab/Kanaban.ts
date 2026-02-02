@@ -1,0 +1,122 @@
+
+
+.bg-gradient-purple {
+  background: linear-gradient(
+    to right,
+    oklch(51.1% 0.262 276.966),
+    oklch(55.8% 0.288 302.321)
+  );
+}
+
+.icon-box{
+  color: gray;
+  font-size: 20px;
+  background-color: #F1F5F9;
+  padding:8px;
+  border-radius: 8px;
+}
+
+.kanaban-column {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 15px;
+  height: 100vh;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+}
+
+.icon-box3{
+  color:#00BC7D ;
+  font-size: 20px;
+  background-color:#ECFDF5 ;
+  padding:8px;
+  border-radius: 12px;
+}
+
+.icon-box2{
+color:#FE9A00 ;
+  font-size: 20px;
+  background-color:#FFFBEB ;
+  padding:8px;
+  border-radius: 12px;
+}
+
+.box-1{
+font-weight: 300;
+}
+
+.boxx{
+  color:#C5CFDB;
+  font-size: 14px;
+ 
+}
+
+
+
+
+.task-card {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    margin: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* تنسيق العنوان */
+.task-card h4 {
+    font-size: 1.5em;
+    margin: 10px 0;
+}
+
+/* تنسيق الأولوية */
+.priority {
+    font-weight: bold;
+    color: green;
+}
+
+/* تنسيق الوصف */
+.task-card p {
+    color: #555;
+    font-size: 1em;
+}
+
+/* تنسيق الزرار */
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* تنسيق الزرار الخاص بـ Start */
+.btn-light {
+    background-color: #f0ad4e;
+    color: white;
+}
+
+.btn-light:hover {
+    background-color: #e08e1f;
+}
+
+/* تنسيق الزرار الخاص بـ Complete */
+.btn-success {
+    background-color: #28a745;
+    color: white;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+}
+
+/* تنسيق الـ icon (الزر الخاص بالحذف) */
+.bi-trash {
+    cursor: pointer;
+    color: red;
+    font-size: 20px;
+}
+
+.bi-trash:hover {
+    color: darkred;
+}

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KANABAN</title>
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="node_modules/@fortawesome/fontawesome-free/css/all.min.css">
+   <link rel="stylesheet" href="src/css/style.css">
+</head>
+<body >
+    
+  <nav class="navbar navbar-dark bg-gradient-purple sticky-top shadow py-3 ">
+            <div class="container d-flex justify-content-between">
+                <div class="d-flex align-items-center gap-2 text-white">
+                    <i class="fa-solid fa-table-columns fs-4"></i>
+                    <h5 class="mb-0 fw-bold fs-4">Kanban</h5>
+                </div>
+                <button class="btn btn-transparent" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                    <i class="fa-solid fa-plus text-white"></i>
+                </button>
+            </div>
+        </nav>
+
+  <div class="container py-5">
+    <div class="row g-4">
+        <div class="col-md-4 ">
+         
+            <div class="kanaban-column">
+                 <div class="d-flex align-items-center gap-3 mb-4">
+                            <div class="icon-box bg-amber-50">
+                              <i class="fa-solid fa-clipboard-list text-muted"></i>
+                            </div>
+
+                            <div class="flex-grow-1">
+                                <p class="fw-semibold mb-0">To Do</p>
+                                <p id="taskInProgressCount" class="fw-semibold">0 tasks</p>
+                            </div>
+                        </div>
+
+                        <div class="task-container" id="tasks-todo">
+                             <div class=" text-center boxx">
+                                <i class="fa-regular fa-folder-open fs-1 mb-2 opacity-50"></i>
+                                <p class="mb-0 text-muted opacity-50 ">No tasks yet</p>
+                                <p class="text-muted opacity-50">Click + to add one</p>
+                            </div>
+                          
+                        </div>
+            </div>
+        </div>
+
+
+
+
+         
+
+<!--  -->
+         <div class="col-md-4">
+                    <div class="kanaban-column" data-status="todo">
+                        <div class="d-flex align-items-center gap-3 mb-4">
+                            <div class="icon-box2 bg-amber-50">
+                                <i class="fa-solid fa-spinner text-amber-500"></i>
+                            </div>
+
+                            <div class="flex-grow-1">
+                                <h5 class="fw-semibold mb-0">In Progress</h5>
+                                <p id="taskInProgressCount" class="text-slate-100 fw-semibold">0 tasks</p>
+                            </div>
+                        </div>
+
+                        <div class="task-container" id="tasks-in-progress">
+                             <div class=" text-center boxx">
+                                <i class="fa-regular fa-folder-open fs-1 mb-2 opacity-50"></i>
+                                <p class="mb-0  opacity-50">No tasks yet</p>
+                                <p class="opacity-50">Click + to add one</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                  <div class="col-md-4">
+                    <div class="kanaban-column" data-status="todo">
+                        <div class="d-flex align-items-center gap-3 mb-4">
+                            <div class="icon-box3 bg-amber-50">
+                                <i class="fa-solid fa-circle-check text-amber-500"></i>
+                            </div>
+
+                            <div class="flex-grow-1">
+                                <p class="fw-semibold mb-0 ">Completed</p>
+                                <p id="taskInProgressCount" class="text-slate-100 fw-semibold">0 tasks</p>
+                            </div>
+                        </div>
+
+                        <div class="task-container" id="tasks-in-progress">
+                             <div class=" text-center boxx ">
+                                <i class="fa-regular fa-folder-open fs-1 mb-2 opacity-50"></i>
+                                <p class="mb-0  opacity-50 ">No tasks yet</p>
+                                <p class="opacity-50">Click + to add one</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+              </div>
+         </div>
+     <!-- *************MODAL********** -->
+
+<div class="modal fade" id="exampleModal" tabindex="-1" >
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Create New Task</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" ></button>
+      </div>
+      <div class="modal-body">
+                <form id="taskForm">
+                 <div class="mb-3">
+                    <i class="fa-solid fa-heading text-muted fs-6 mb-2"></i>
+                    <label class="mb-2" id="task-Titlee" >Task Title <span class="text-danger">*</span></label>
+                   <input type="text" class="form-control" id="floatingInputValue" placeholder="What needs to be done">
+                </div>
+
+                 <div class="d-flex gap-2  align-items-center">
+                                <div class="mb-3 flex-grow-1">
+                                    <i class="fa-solid fa-flag text-slate-100 text-muted "></i>
+                                    <label class="form-label" id="task-priority">Priority</label>
+                                    <select class="form-select">
+                                        <option>Low</option>
+                                        <option selected>Medium</option>
+                                        <option>High</option>
+                                    </select>
+                                </div>
+
+                                <div class="mb-3 flex-grow-1">
+                                    <i class="fa-regular fa-calendar text-slate-100 text-muted "></i>
+                                    <label class="form-label text-muted " id="task-due-data">Due Date</label>
+                                    <input type="date" class="form-control" />
+                                </div>
+                            </div>
+              <div class="">
+                <i class="fa-solid fa-align-left text-muted mb-2"></i>
+                <label class="text-muted mb-2" >Description</label>
+                  <textarea class="form-control"  placeholder="Add details about this Task"  style="height:70px"></textarea>
+                 </div>
+               
+        </form>
+
+        <div id="tasks-todo"></div>
+<div id="tasks-in-progress"></div>
+<div id="tasks-completed"></div>
+      </div>
+      <div class="modal-footer">
+        <button id="cancelBtn" type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button id="taskBtn"  type="button" class="btn btn-primary">Add Task</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="index.js"></script>
+</body>
+</html>
